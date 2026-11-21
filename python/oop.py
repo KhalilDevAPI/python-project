@@ -1,6 +1,12 @@
 # Python program to
 # demonstrate instantiating
 # a class
+from abc import ABC,abstractmethod
+
+
+def  wellcom():
+   print("wellcom to python")
+
 
 class Dog:
     def __init__(self,name,age):
