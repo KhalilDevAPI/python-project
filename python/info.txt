@@ -1,0 +1,5 @@
+- نام کاربری: KhalilDevAPI
+- مخزن: python-project
+- شاخه اصلی: main
+- اتصال Remote: موفق
+- ارسال اطلاعات: موفق

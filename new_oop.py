@@ -1,4 +1,6 @@
+
 class Student:
+
    def __init__(self,name,family,code,password):
     
       self.name=name
@@ -8,7 +10,8 @@ class Student:
 
    def register(self,code_register):
       self.code=code_register
-    
+   def insert_codemelli(code,self):
+      self.code=code
    
    def print_info(self): 
     return self.name,self.code
@@ -33,6 +36,11 @@ print("name is \n",str_name)
 
 
 #print("class s2==\n",s2)
+def value_check(valu):
+   if valu is None:
+      print("value is None")
+   else:print("value is ",valu)
 
+value_check(None)
 
  

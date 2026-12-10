@@ -1,0 +1,36 @@
+RAM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+gps_buffer                                                                        0x0500     100
+rx_buffer0                                                                        0x0564       8
+rx_wr_index0                                                                      0x056C       1
+rx_rd_index0                                                                      0x056D       1
+rx_counter0                                                                       0x056E       1
+rx_buffer1                                                                        0x056F       8
+rx_wr_index1                                                                      0x0577       1
+rx_rd_index1                                                                      0x0578       1
+rx_counter1                                                                       0x0579       1
+
+EEPROM Allocation [bytes]
+Variable                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+
+Register Allocation
+Variable                                                                          Register  Size
+------------------------------------------------------------------------------------------------
+gps_index                                                                         R5           1
+gps_ready                                                                         R4           1
+tick                                                                              R6,R7        2
+pin                                                                               R8,R9        2
+cnt_key                                                                           R10,R11      2
+len                                                                               R12,R13      2
+rx_buffer_overflow0                                                               R2.0      1bit
+rx_buffer_overflow1                                                               R2.1      1bit
+
+FLASH Allocation [words]
+Function                                                                          Address   Size
+------------------------------------------------------------------------------------------------
+usart0_rx_isr                                                                     0x001CC     44
+usart1_rx_isr                                                                     0x001F8     77
+timer0_ovf_isr                                                                    0x00245      1
+main                                                                              0x00246    132
